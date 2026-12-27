@@ -1,20 +1,20 @@
 {
     "schemaVersion":  1,
     "channel":  "stable",
-    "version":  "1.6.1",
+    "version":  "1.6.2",
     "releaseDate":  "2026-12-27",
     "mandatory":  false,
-    "downloadUrl":  "https://github.com/mrfost07/Folio/releases/download/v1.6.1/Folio_Setup_1.6.1_x64.exe",
-    "sha256":  "4D8B15EEBA70A9CC3002B2B971435B03F2180078DFF36B5FDB77D07AD2417611",
-    "size":  34523234,
-    "signature":  "5zyKmLRERAHGJyQE6Lfoqj9BMsKqpiN58jAuxP8z2RR81QxkPfq9aBoTG6yfXvO3zrA68W91meM/qJlnLnRitg==",
-    "arm64DownloadUrl":  "https://github.com/mrfost07/Folio/releases/download/v1.6.1/Folio_Setup_1.6.1_arm64.exe",
-    "arm64Sha256":  "5088706F026E4438F0CA04F41929EBE60F2012F0F2E5ECEF61F1447EB4AD5A41",
-    "arm64Size":  33882404,
-    "arm64Signature":  "HpCu/WQgOEor7B3KZaAeiF0RMHSviOyi0xbkzC7Z2WFXlGBDfk3sZb76UCv4wbqIzSImLNCbnOELv4X2Brq7Pw==",
+    "downloadUrl":  "https://github.com/mrfost07/Folio/releases/download/v1.6.2/Folio_Setup_1.6.2_x64.exe",
+    "sha256":  "0ABA6FB43CF8D76362A81187845DCD9FB21227C4D5E69D42A80B1D94474B3A5C",
+    "size":  34504303,
+    "signature":  "bA/DyDkc2lo9FAsDrnoGJ9xBw5hrprSW8Ea497ZKvt/jSCk+Qxh98iW1auzh6E0WBZ7RXBYdBT/yIPiS3SlysA==",
+    "arm64DownloadUrl":  "https://github.com/mrfost07/Folio/releases/download/v1.6.2/Folio_Setup_1.6.2_arm64.exe",
+    "arm64Sha256":  "D40025E475D3CA7727486229EC51E5CCD2E0C051FED985C49C6729BBA99A23E7",
+    "arm64Size":  33890547,
+    "arm64Signature":  "vY1OrPXPJXFp67gQ8/oCnQEYhlxeaNaKu/TQGnkLQeuH6hXpEFvu3pRxrUCihxIy38Rfm4vxEDCsSmpEU+aMCQ==",
     "manualDownloadUrl":  "https://mrfost07.github.io/folio/download/",
-    "releaseNotesUrl":  "https://github.com/mrfost07/Folio/releases/tag/v1.6.1",
+    "releaseNotesUrl":  "https://github.com/mrfost07/Folio/releases/tag/v1.6.2",
     "summary":  {
-                    "en-US":  "Updates now install within minutes after a short notice, with a new Updates button and a What\u0027s new screen."
+                    "en-US":  "Updates now also install over metered Wi-Fi, and the update message appears again."
                 }
 }
